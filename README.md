@@ -1,8 +1,8 @@
-# 🦊 Flowstate
+# 🦊 Noya-Scheduler
 
-**Flowstate** is a calm, personal productivity companion built around your natural energy rhythms, accompanied by your focus companion **Noya**.
+**Noya-Scheduler** (formerly Flowstate) is a calm day planner built around the hours you think best, with **Noya** the fox to keep you company.
 
-Rather than managing rigid, stressful to-do lists, Flowstate helps you balance deep work with restorative recovery so you can stay consistent without burnout.
+Rather than managing rigid, stressful to-do lists, Noya helps you balance deep work with restorative recovery so you can stay consistent without burnout.
 
 ---
 
@@ -11,7 +11,7 @@ Rather than managing rigid, stressful to-do lists, Flowstate helps you balance d
 - **Energy-Rhythm Scheduling:** Automatically plans your most demanding tasks during peak energy windows and places rest breaks during natural recovery dips.
 - **Noya Companion:** An interactive presence that tracks your daily flow, celebrates completed commitments, and keeps you encouraged.
 - **Distraction-Free Focus Rooms:** Built-in ambient soundscapes and gentle timers to help you enter and sustain focus sessions.
-- **Streak & Shield Protection:** Earn streak freeze shields through focus habits and daily consistency to protect your progress when life happens.
+- **Flow Charges:** Earn them through focus sessions, or use them for AI planning and to bring back a lost streak.
 - **Flow Hub:** Track your personal progress, manage rewards, and access focus tools.
 
 ---
@@ -19,28 +19,28 @@ Rather than managing rigid, stressful to-do lists, Flowstate helps you balance d
 ### 🌐 Official Links
 
 - **Website:** [flowstate-noya.pages.dev](https://flowstate-noya.pages.dev/)
-- **Latest Release:** [Flowstate 1.1.0 (Build 10)](https://github.com/Milindskii/Flowstate-Downloads/releases/tag/v1.1.0-build10)
+- **What is new:** [latest release](https://github.com/Milindskii/Flowstate-Downloads/releases/latest)
 
 ---
 
-### 📥 Download Flowstate for Android
+### 📥 Download for Android
 
 Download the latest verified APK directly to your Android device:
 
-**[⬇️ Download Flowstate APK (v1.1.0, Build 10)](https://github.com/Milindskii/Flowstate-Downloads/releases/latest/download/Flowstate.apk)**
+**[⬇️ Download the newest version (APK)](https://github.com/Milindskii/Flowstate-Downloads/releases/latest/download/Flowstate.apk)**
 
-*(SHA-256 Checksum: `3b6c08843a808e53c8fdb8f64df4125ce523892ada7f5133f90025e35362124d`)*
+*(The SHA-256 checksum is on the [release page](https://github.com/Milindskii/Flowstate-Downloads/releases/latest).)*
 
 ---
 
 ### 📲 Installation Instructions
 
-1. Download `Flowstate.apk` using the link above on your Android phone (Android 7.0+).
+1. Download `Flowstate.apk` (the file keeps its old name) using the link above on your Android phone (Android 7.0+).
 2. Open the downloaded file from your browser's download manager or Files app.
 3. If prompted by Android to allow installation from unknown sources, tap **Settings** and enable **"Allow from this source"**.
-4. Tap **Install** and launch Flowstate.
+4. Tap **Install** and open Noya-Scheduler.
 
-> **Note on Updates:** Build 10 installs seamlessly over existing Flowstate v1.1.0 installations without losing any local data.
+> **Updating from Flowstate?** Install over the app you have. Your tasks and sign-in stay. Do not uninstall first.
 
 ---
 
