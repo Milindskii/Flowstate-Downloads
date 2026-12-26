@@ -38,7 +38,7 @@ Download the latest verified APK directly to your Android device:
 1. Download `Noya-Scheduler.apk` using the link above on your Android phone (Android 7.0+).
 2. Open the downloaded file from your browser's download manager or Files app.
 3. If prompted by Android to allow installation from unknown sources, tap **Settings** and enable **"Allow from this source"**.
-4. Tap **Install** and open Noya-Scheduler.
+4. Tap **Install** and open **Noya** (that is its name on your phone).
 
 > **Updating from Flowstate?** Install over the app you have. Your tasks and sign-in stay. Do not uninstall first.
 
